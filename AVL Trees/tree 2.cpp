@@ -1,2 +1,2 @@
 #include<studio.h>
-#include<
+#inc
