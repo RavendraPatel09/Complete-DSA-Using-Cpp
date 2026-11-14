@@ -27,11 +27,8 @@ class Solution:
 
                 if new_count > k:
                     continue
-
                 state = (nei, new_count)
-
                 new_cost = cost + weight
-
                 if new_cost < dist.get(state, float('inf')):
                     dist[state] = new_cost
                     heapq.heappush(
