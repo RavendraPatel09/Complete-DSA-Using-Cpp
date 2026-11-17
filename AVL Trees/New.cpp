@@ -6,7 +6,6 @@ class Solution:
 
         for u, v, w in edges:
             graph[u].append((v, w))
-
         pq = [(0, 0, 1)]
 
         dist = {}
