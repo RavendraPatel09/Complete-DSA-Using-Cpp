@@ -1,6 +1,4 @@
 import heapq
-
-
 class Solution:
     def shortestPath(self, n, edges, labels, k):
         graph = [[] for _ in range(n)]
